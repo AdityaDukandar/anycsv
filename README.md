@@ -1,4 +1,7 @@
 # Prophet Forecast Studio
+
+Prophet Forecast Studio is a hosted Streamlit application that lets users upload arbitrary CSV datasets and automatically generates accurate time-series forecasts. An automated preprocessing pipeline cleans the data on import — parsing dates flexibly, averaging duplicate timestamps, interpolating missing numeric values, filling gaps in the date grid, and coercing non-numeric cells — so the underlying Prophet model produces reliable output even with messy or incomplete data. Features include configurable seasonality, growth modes, country holidays, external regressors, cross-validation, hyperparameter tuning, and CSV/JSON export of forecasts, metrics, and model configuration.
+
 Independent Streamlit implementation of the requested StreamProphet workflow. Use Python 3.11 and run from this directory.
 
     python -m venv .venv
